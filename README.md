@@ -1,4 +1,4 @@
-# Cecil ANSI Utilities
+# Cecil Bridge
 Copyright 2026 Cecil Libraries Organization and the Founder(s) Chaosyr
 ___
 ## FAQ's/Project Intro
@@ -12,7 +12,7 @@ ___
 ### What is this Library for?
 This library is primarily for enabling the ability to send messages back and forth between 2 different runtimes. This is intended for usage in the case where you need Modern API's back in a runtime using a severely outdated net version. For example, in the case where you need DSharp+ [net9.0 library] in a BepInEx mod [in this example on netframework3.5]. It's pretty simple to do and use, as long as you have a way of mapping paths for both ends so they can communicate, and having a way they can reach a text file that they would both read, note the library in present wont make the file.
 ___
-## Library Documentation (Ansi Utils)
+## Library Documentation (Bridge)
 ___
 This will probably be easier to navigate through in the GitHub's Wiki, however this will just be as in depth as the Wiki will be, so everything you need will be within this very file, the Code is also fully commented if you wish to jump straight into coding. If any explanations are weaker than other let us know so we can fix it up!
 ### Initializing a Sender
